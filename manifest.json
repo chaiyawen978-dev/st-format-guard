@@ -1,0 +1,12 @@
+{
+    "display_name": "防掉格式",
+    "loading_order": 90,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "xingxingxingxiao44-create",
+    "version": "1.0.0",
+    "homePage": "https://github.com/xingxingxingxiao44-create/st-format-guard",
+    "auto_update": true
+}
