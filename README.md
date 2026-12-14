@@ -6,4 +6,4 @@
 
 每条 AI 消息的「…」里有「修复格式」按钮，可手动修一条。设置在扩展面板「防掉格式」。
 
-安装：扩展 → 安装扩展 → 填 `https://github.com/xingxingxingxiao44-create/st-format-guard`
+安装：扩展 → 安装扩展 → 填 `https://github.com/chaiyawen978-dev/st-format-guard`
